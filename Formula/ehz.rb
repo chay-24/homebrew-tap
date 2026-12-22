@@ -5,21 +5,21 @@
 class Ehz < Formula
   desc "CLI for inspecting Strimzi Kafka messages on OpenShift"
   homepage "https://github.com/chay-24/ehz"
-  version "1.2.2"
+  version "1.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/chay-24/ehz/releases/download/v1.2.2/ehz_1.2.2_darwin_amd64.tar.gz"
-      sha256 "b8cdfcbaf617cd0b46df4432fd017a54a2bf4f3164fa7fad453d2f371dbff257"
+      url "https://github.com/chay-24/ehz/releases/download/v1.3.0/ehz_1.3.0_darwin_amd64.tar.gz"
+      sha256 "630d170596895aadef19c0a553b18f73de24800897e46ea86c0938646ef4803b"
 
       define_method(:install) do
         bin.install "ehz"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/chay-24/ehz/releases/download/v1.2.2/ehz_1.2.2_darwin_arm64.tar.gz"
-      sha256 "44cdc52009b91a23459015986d22ef0ed03576ca9a4a9629a87d3363ed2b2e6c"
+      url "https://github.com/chay-24/ehz/releases/download/v1.3.0/ehz_1.3.0_darwin_arm64.tar.gz"
+      sha256 "797477052a13c26a05d2bce2f87f5661a72dc1bcb4405a6792d31baf8dd9d1dd"
 
       define_method(:install) do
         bin.install "ehz"
@@ -29,15 +29,15 @@ class Ehz < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chay-24/ehz/releases/download/v1.2.2/ehz_1.2.2_linux_amd64.tar.gz"
-      sha256 "9964e935e2389da2c3973e24353b1ff83d7d5942678b20ab1096a20c20e8e0f8"
+      url "https://github.com/chay-24/ehz/releases/download/v1.3.0/ehz_1.3.0_linux_amd64.tar.gz"
+      sha256 "08581b64a4f84e5e3bb636db31569574f3ead9509395c2732c32e032d6778aef"
       define_method(:install) do
         bin.install "ehz"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chay-24/ehz/releases/download/v1.2.2/ehz_1.2.2_linux_arm64.tar.gz"
-      sha256 "772d9bbd6620923c92a44f2d2ada1533f7c304981d3deebd14b4e57bc77ca43e"
+      url "https://github.com/chay-24/ehz/releases/download/v1.3.0/ehz_1.3.0_linux_arm64.tar.gz"
+      sha256 "753df9583ced40460b2f88fa0067d2892b122d9ff1da1ebc3a267c6011153370"
       define_method(:install) do
         bin.install "ehz"
       end
